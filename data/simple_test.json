@@ -1,0 +1,1002 @@
+[
+  {
+    "doc_a": "I have a fleabane.",
+    "doc_b": "I have a simple.",
+    "doc_target": "I have a herb.",
+    "noun_a": "fleabane",
+    "noun_b": "simple",
+    "hypernym": "herb",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a apple blight.",
+    "doc_b": "I have a halo blight.",
+    "doc_target": "I have a blight.",
+    "noun_a": "apple blight",
+    "noun_b": "halo blight",
+    "hypernym": "blight",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a interlayer.",
+    "doc_b": "I have a upper mantle.",
+    "doc_target": "I have a layer.",
+    "noun_a": "interlayer",
+    "noun_b": "upper mantle",
+    "hypernym": "layer",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a pepper shrub.",
+    "doc_b": "I have a cushion flower.",
+    "doc_target": "I have a shrub.",
+    "noun_a": "pepper shrub",
+    "noun_b": "cushion flower",
+    "hypernym": "shrub",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a fringepod.",
+    "doc_b": "I have a herbage.",
+    "doc_target": "I have a herb.",
+    "noun_a": "fringepod",
+    "noun_b": "herbage",
+    "hypernym": "herb",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a headliner.",
+    "doc_b": "I have a puppeteer.",
+    "doc_target": "I have a performer.",
+    "noun_a": "headliner",
+    "noun_b": "puppeteer",
+    "hypernym": "performer",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a jackfruit.",
+    "doc_b": "I have a durian.",
+    "doc_target": "I have a edible fruit.",
+    "noun_a": "jackfruit",
+    "noun_b": "durian",
+    "hypernym": "edible fruit",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a court.",
+    "doc_b": "I have a study.",
+    "doc_target": "I have a room.",
+    "noun_a": "court",
+    "noun_b": "study",
+    "hypernym": "room",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a catalase.",
+    "doc_b": "I have a lipase.",
+    "doc_target": "I have a enzyme.",
+    "noun_a": "catalase",
+    "noun_b": "lipase",
+    "hypernym": "enzyme",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a custodianship.",
+    "doc_b": "I have a messiahship.",
+    "doc_target": "I have a position.",
+    "noun_a": "custodianship",
+    "noun_b": "messiahship",
+    "hypernym": "position",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a development.",
+    "doc_b": "I have a enhancement.",
+    "doc_target": "I have a improvement.",
+    "noun_a": "development",
+    "noun_b": "enhancement",
+    "hypernym": "improvement",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a demerara.",
+    "doc_b": "I have a Jamaica rum.",
+    "doc_target": "I have a rum.",
+    "noun_a": "demerara",
+    "noun_b": "Jamaica rum",
+    "hypernym": "rum",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a base.",
+    "doc_b": "I have a undercarriage.",
+    "doc_target": "I have a support.",
+    "noun_a": "base",
+    "noun_b": "undercarriage",
+    "hypernym": "support",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a ayapana.",
+    "doc_b": "I have a celeriac.",
+    "doc_target": "I have a herb.",
+    "noun_a": "ayapana",
+    "noun_b": "celeriac",
+    "hypernym": "herb",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a arthropod.",
+    "doc_b": "I have a mollusk.",
+    "doc_target": "I have a invertebrate.",
+    "noun_a": "arthropod",
+    "noun_b": "mollusk",
+    "hypernym": "invertebrate",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a chives.",
+    "doc_b": "I have a dock.",
+    "doc_target": "I have a herb.",
+    "noun_a": "chives",
+    "noun_b": "dock",
+    "hypernym": "herb",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a receiver.",
+    "doc_b": "I have a portfolio.",
+    "doc_target": "I have a set.",
+    "noun_a": "receiver",
+    "noun_b": "portfolio",
+    "hypernym": "set",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a slime mold.",
+    "doc_b": "I have a rust.",
+    "doc_target": "I have a fungus.",
+    "noun_a": "slime mold",
+    "noun_b": "rust",
+    "hypernym": "fungus",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a metacarpal vein.",
+    "doc_b": "I have a ovarian vein.",
+    "doc_target": "I have a vein.",
+    "noun_a": "metacarpal vein",
+    "noun_b": "ovarian vein",
+    "hypernym": "vein",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a altarpiece.",
+    "doc_b": "I have a fire screen.",
+    "doc_target": "I have a screen.",
+    "noun_a": "altarpiece",
+    "noun_b": "fire screen",
+    "hypernym": "screen",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a radicle.",
+    "doc_b": "I have a rotator cuff.",
+    "doc_target": "I have a body part.",
+    "noun_a": "radicle",
+    "noun_b": "rotator cuff",
+    "hypernym": "body part",
+    "depth_a": 2,
+    "depth_b": 2
+  },
+  {
+    "doc_a": "I have a envelope.",
+    "doc_b": "I have a nosebag.",
+    "doc_target": "I have a bag.",
+    "noun_a": "envelope",
+    "noun_b": "nosebag",
+    "hypernym": "bag",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a contraction.",
+    "doc_b": "I have a syncategorem.",
+    "doc_target": "I have a word.",
+    "noun_a": "contraction",
+    "noun_b": "syncategorem",
+    "hypernym": "word",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a back room.",
+    "doc_b": "I have a billiard room.",
+    "doc_target": "I have a room.",
+    "noun_a": "back room",
+    "noun_b": "billiard room",
+    "hypernym": "room",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a lineup.",
+    "doc_b": "I have a balkline.",
+    "doc_target": "I have a line.",
+    "noun_a": "lineup",
+    "noun_b": "balkline",
+    "hypernym": "line",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a white milkweed.",
+    "doc_b": "I have a poke milkweed.",
+    "doc_target": "I have a milkweed.",
+    "noun_a": "white milkweed",
+    "noun_b": "poke milkweed",
+    "hypernym": "milkweed",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a palm.",
+    "doc_b": "I have a timber tree.",
+    "doc_target": "I have a tree.",
+    "noun_a": "palm",
+    "noun_b": "timber tree",
+    "hypernym": "tree",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a timbale.",
+    "doc_b": "I have a sauerkraut.",
+    "doc_target": "I have a dish.",
+    "noun_a": "timbale",
+    "noun_b": "sauerkraut",
+    "hypernym": "dish",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a collagenase.",
+    "doc_b": "I have a secretase.",
+    "doc_target": "I have a enzyme.",
+    "noun_a": "collagenase",
+    "noun_b": "secretase",
+    "hypernym": "enzyme",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a embellishment.",
+    "doc_b": "I have a lunula.",
+    "doc_target": "I have a decoration.",
+    "noun_a": "embellishment",
+    "noun_b": "lunula",
+    "hypernym": "decoration",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a by-line.",
+    "doc_b": "I have a trend line.",
+    "doc_target": "I have a line.",
+    "noun_a": "by-line",
+    "noun_b": "trend line",
+    "hypernym": "line",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a special.",
+    "doc_b": "I have a chop suey.",
+    "doc_target": "I have a dish.",
+    "noun_a": "special",
+    "noun_b": "chop suey",
+    "hypernym": "dish",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a ala.",
+    "doc_b": "I have a condyle.",
+    "doc_target": "I have a process.",
+    "noun_a": "ala",
+    "noun_b": "condyle",
+    "hypernym": "process",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a all-rounder.",
+    "doc_b": "I have a horticulturist.",
+    "doc_target": "I have a expert.",
+    "noun_a": "all-rounder",
+    "noun_b": "horticulturist",
+    "hypernym": "expert",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a derris.",
+    "doc_b": "I have a wahoo.",
+    "doc_target": "I have a shrub.",
+    "noun_a": "derris",
+    "noun_b": "wahoo",
+    "hypernym": "shrub",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a cut of beef.",
+    "doc_b": "I have a cut of veal.",
+    "doc_target": "I have a cut.",
+    "noun_a": "cut of beef",
+    "noun_b": "cut of veal",
+    "hypernym": "cut",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a apostleship.",
+    "doc_b": "I have a mid-on.",
+    "doc_target": "I have a position.",
+    "noun_a": "apostleship",
+    "noun_b": "mid-on",
+    "hypernym": "position",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a ex-spouse.",
+    "doc_b": "I have a pledger.",
+    "doc_target": "I have a adult.",
+    "noun_a": "ex-spouse",
+    "noun_b": "pledger",
+    "hypernym": "adult",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a tear.",
+    "doc_b": "I have a threshing.",
+    "doc_target": "I have a separation.",
+    "noun_a": "tear",
+    "noun_b": "threshing",
+    "hypernym": "separation",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a rosemary.",
+    "doc_b": "I have a sage.",
+    "doc_target": "I have a herb.",
+    "noun_a": "rosemary",
+    "noun_b": "sage",
+    "hypernym": "herb",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a mandala.",
+    "doc_b": "I have a marking.",
+    "doc_target": "I have a design.",
+    "noun_a": "mandala",
+    "noun_b": "marking",
+    "hypernym": "design",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a minority.",
+    "doc_b": "I have a prime.",
+    "doc_target": "I have a number.",
+    "noun_a": "minority",
+    "noun_b": "prime",
+    "hypernym": "number",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a reduplication.",
+    "doc_b": "I have a vocable.",
+    "doc_target": "I have a word.",
+    "noun_a": "reduplication",
+    "noun_b": "vocable",
+    "hypernym": "word",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a mayapple.",
+    "doc_b": "I have a coreopsis.",
+    "doc_target": "I have a herb.",
+    "noun_a": "mayapple",
+    "noun_b": "coreopsis",
+    "hypernym": "herb",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a hookup.",
+    "doc_b": "I have a discipline.",
+    "doc_target": "I have a system.",
+    "noun_a": "hookup",
+    "noun_b": "discipline",
+    "hypernym": "system",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a leeward.",
+    "doc_b": "I have a northeast.",
+    "doc_target": "I have a direction.",
+    "noun_a": "leeward",
+    "noun_b": "northeast",
+    "hypernym": "direction",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a theorem.",
+    "doc_b": "I have a idealization.",
+    "doc_target": "I have a idea.",
+    "noun_a": "theorem",
+    "noun_b": "idealization",
+    "hypernym": "idea",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a dame.",
+    "doc_b": "I have a lass.",
+    "doc_target": "I have a girl.",
+    "noun_a": "dame",
+    "noun_b": "lass",
+    "hypernym": "girl",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a Qiang.",
+    "doc_b": "I have a Kachin.",
+    "doc_target": "I have a Tibeto-Burman.",
+    "noun_a": "Qiang",
+    "noun_b": "Kachin",
+    "hypernym": "Tibeto-Burman",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a Luxemburger.",
+    "doc_b": "I have a Swede.",
+    "doc_target": "I have a European.",
+    "noun_a": "Luxemburger",
+    "noun_b": "Swede",
+    "hypernym": "European",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a reseda.",
+    "doc_b": "I have a umbrella plant.",
+    "doc_target": "I have a herb.",
+    "noun_a": "reseda",
+    "noun_b": "umbrella plant",
+    "hypernym": "herb",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a tip-off.",
+    "doc_b": "I have a secret.",
+    "doc_target": "I have a information.",
+    "noun_a": "tip-off",
+    "noun_b": "secret",
+    "hypernym": "information",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a chamomile.",
+    "doc_b": "I have a costusroot.",
+    "doc_target": "I have a herb.",
+    "noun_a": "chamomile",
+    "noun_b": "costusroot",
+    "hypernym": "herb",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a keratoiritis.",
+    "doc_b": "I have a prostatitis.",
+    "doc_target": "I have a inflammation.",
+    "noun_a": "keratoiritis",
+    "noun_b": "prostatitis",
+    "hypernym": "inflammation",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a antiperspirant.",
+    "doc_b": "I have a deodorant.",
+    "doc_target": "I have a toiletry.",
+    "noun_a": "antiperspirant",
+    "noun_b": "deodorant",
+    "hypernym": "toiletry",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a improvisation.",
+    "doc_b": "I have a pis aller.",
+    "doc_target": "I have a expedient.",
+    "noun_a": "improvisation",
+    "noun_b": "pis aller",
+    "hypernym": "expedient",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a keratitis.",
+    "doc_b": "I have a myositis.",
+    "doc_target": "I have a inflammation.",
+    "noun_a": "keratitis",
+    "noun_b": "myositis",
+    "hypernym": "inflammation",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a agronomist.",
+    "doc_b": "I have a investigator.",
+    "doc_target": "I have a expert.",
+    "noun_a": "agronomist",
+    "noun_b": "investigator",
+    "hypernym": "expert",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a ball.",
+    "doc_b": "I have a alto.",
+    "doc_target": "I have a pitch.",
+    "noun_a": "ball",
+    "noun_b": "alto",
+    "hypernym": "pitch",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a bracer.",
+    "doc_b": "I have a shelter.",
+    "doc_target": "I have a protective covering.",
+    "noun_a": "bracer",
+    "noun_b": "shelter",
+    "hypernym": "protective covering",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a emblem.",
+    "doc_b": "I have a trap.",
+    "doc_target": "I have a design.",
+    "noun_a": "emblem",
+    "noun_b": "trap",
+    "hypernym": "design",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a aerobe.",
+    "doc_b": "I have a saprobe.",
+    "doc_target": "I have a living thing.",
+    "noun_a": "aerobe",
+    "noun_b": "saprobe",
+    "hypernym": "living thing",
+    "depth_a": 2,
+    "depth_b": 2
+  },
+  {
+    "doc_a": "I have a Indian red.",
+    "doc_b": "I have a mud.",
+    "doc_target": "I have a soil.",
+    "noun_a": "Indian red",
+    "noun_b": "mud",
+    "hypernym": "soil",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a lily.",
+    "doc_b": "I have a lilyturf.",
+    "doc_target": "I have a liliaceous plant.",
+    "noun_a": "lily",
+    "noun_b": "lilyturf",
+    "hypernym": "liliaceous plant",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a Indian summer.",
+    "doc_b": "I have a usance.",
+    "doc_target": "I have a time period.",
+    "noun_a": "Indian summer",
+    "noun_b": "usance",
+    "hypernym": "time period",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a hypoglycemia.",
+    "doc_b": "I have a numbness.",
+    "doc_target": "I have a symptom.",
+    "noun_a": "hypoglycemia",
+    "noun_b": "numbness",
+    "hypernym": "symptom",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a curry.",
+    "doc_b": "I have a potpie.",
+    "doc_target": "I have a dish.",
+    "noun_a": "curry",
+    "noun_b": "potpie",
+    "hypernym": "dish",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a brussels sprout.",
+    "doc_b": "I have a Chinese cabbage.",
+    "doc_target": "I have a crucifer.",
+    "noun_a": "brussels sprout",
+    "noun_b": "Chinese cabbage",
+    "hypernym": "crucifer",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a bowling alley.",
+    "doc_b": "I have a skyscraper.",
+    "doc_target": "I have a building.",
+    "noun_a": "bowling alley",
+    "noun_b": "skyscraper",
+    "hypernym": "building",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a animal material.",
+    "doc_b": "I have a particulate.",
+    "doc_target": "I have a material.",
+    "noun_a": "animal material",
+    "noun_b": "particulate",
+    "hypernym": "material",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a garnierite.",
+    "doc_b": "I have a pyrrhotite.",
+    "doc_target": "I have a mineral.",
+    "noun_a": "garnierite",
+    "noun_b": "pyrrhotite",
+    "hypernym": "mineral",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a archegonium.",
+    "doc_b": "I have a cup.",
+    "doc_target": "I have a plant organ.",
+    "noun_a": "archegonium",
+    "noun_b": "cup",
+    "hypernym": "plant organ",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a breadroot.",
+    "doc_b": "I have a henbane.",
+    "doc_target": "I have a herb.",
+    "noun_a": "breadroot",
+    "noun_b": "henbane",
+    "hypernym": "herb",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a chambray.",
+    "doc_b": "I have a seersucker.",
+    "doc_target": "I have a fabric.",
+    "noun_a": "chambray",
+    "noun_b": "seersucker",
+    "hypernym": "fabric",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a primateship.",
+    "doc_b": "I have a decubitus.",
+    "doc_target": "I have a position.",
+    "noun_a": "primateship",
+    "noun_b": "decubitus",
+    "hypernym": "position",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a manakin.",
+    "doc_b": "I have a ovenbird.",
+    "doc_target": "I have a tyrannid.",
+    "noun_a": "manakin",
+    "noun_b": "ovenbird",
+    "hypernym": "tyrannid",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a turfing daisy.",
+    "doc_b": "I have a astilbe.",
+    "doc_target": "I have a herb.",
+    "noun_a": "turfing daisy",
+    "noun_b": "astilbe",
+    "hypernym": "herb",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a oppression.",
+    "doc_b": "I have a incision.",
+    "doc_target": "I have a depression.",
+    "noun_a": "oppression",
+    "noun_b": "incision",
+    "hypernym": "depression",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a wiggle.",
+    "doc_b": "I have a precession.",
+    "doc_target": "I have a motion.",
+    "noun_a": "wiggle",
+    "noun_b": "precession",
+    "hypernym": "motion",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a severance.",
+    "doc_b": "I have a neck.",
+    "doc_target": "I have a cut.",
+    "noun_a": "severance",
+    "noun_b": "neck",
+    "hypernym": "cut",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a mid-November.",
+    "doc_b": "I have a iron age.",
+    "doc_target": "I have a time period.",
+    "noun_a": "mid-November",
+    "noun_b": "iron age",
+    "hypernym": "time period",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a chain.",
+    "doc_b": "I have a span.",
+    "doc_target": "I have a linear unit.",
+    "noun_a": "chain",
+    "noun_b": "span",
+    "hypernym": "linear unit",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a conceptualism.",
+    "doc_b": "I have a formalism.",
+    "doc_target": "I have a philosophical doctrine.",
+    "noun_a": "conceptualism",
+    "noun_b": "formalism",
+    "hypernym": "philosophical doctrine",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a carissa.",
+    "doc_b": "I have a jujube.",
+    "doc_target": "I have a shrub.",
+    "noun_a": "carissa",
+    "noun_b": "jujube",
+    "hypernym": "shrub",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a Kazak.",
+    "doc_b": "I have a Yakut.",
+    "doc_target": "I have a Turki.",
+    "noun_a": "Kazak",
+    "noun_b": "Yakut",
+    "hypernym": "Turki",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a algometer.",
+    "doc_b": "I have a measuring stick.",
+    "doc_target": "I have a measuring instrument.",
+    "noun_a": "algometer",
+    "noun_b": "measuring stick",
+    "hypernym": "measuring instrument",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a painting.",
+    "doc_b": "I have a custom.",
+    "doc_target": "I have a trade.",
+    "noun_a": "painting",
+    "noun_b": "custom",
+    "hypernym": "trade",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a Hungarian.",
+    "doc_b": "I have a Maltese.",
+    "doc_target": "I have a European.",
+    "noun_a": "Hungarian",
+    "noun_b": "Maltese",
+    "hypernym": "European",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a burdensomeness.",
+    "doc_b": "I have a problem.",
+    "doc_target": "I have a difficulty.",
+    "noun_a": "burdensomeness",
+    "noun_b": "problem",
+    "hypernym": "difficulty",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a hinge joint.",
+    "doc_b": "I have a knuckle.",
+    "doc_target": "I have a synovial joint.",
+    "noun_a": "hinge joint",
+    "noun_b": "knuckle",
+    "hypernym": "synovial joint",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a Fox.",
+    "doc_b": "I have a Kickapoo.",
+    "doc_target": "I have a Algonquian.",
+    "noun_a": "Fox",
+    "noun_b": "Kickapoo",
+    "hypernym": "Algonquian",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a blazing star.",
+    "doc_b": "I have a butterweed.",
+    "doc_target": "I have a wildflower.",
+    "noun_a": "blazing star",
+    "noun_b": "butterweed",
+    "hypernym": "wildflower",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a fenestration.",
+    "doc_b": "I have a resection.",
+    "doc_target": "I have a operation.",
+    "noun_a": "fenestration",
+    "noun_b": "resection",
+    "hypernym": "operation",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a sunset.",
+    "doc_b": "I have a zero hour.",
+    "doc_target": "I have a hour.",
+    "noun_a": "sunset",
+    "noun_b": "zero hour",
+    "hypernym": "hour",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a black-eyed pea.",
+    "doc_b": "I have a field pea.",
+    "doc_target": "I have a legume.",
+    "noun_a": "black-eyed pea",
+    "noun_b": "field pea",
+    "hypernym": "legume",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a economy.",
+    "doc_b": "I have a overdrive.",
+    "doc_target": "I have a action.",
+    "noun_a": "economy",
+    "noun_b": "overdrive",
+    "hypernym": "action",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a naval unit.",
+    "doc_b": "I have a mujahidin.",
+    "doc_target": "I have a military unit.",
+    "noun_a": "naval unit",
+    "noun_b": "mujahidin",
+    "hypernym": "military unit",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a sand verbena.",
+    "doc_b": "I have a Arnica montana.",
+    "doc_target": "I have a wildflower.",
+    "noun_a": "sand verbena",
+    "noun_b": "Arnica montana",
+    "hypernym": "wildflower",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a anticholinergic.",
+    "doc_b": "I have a pharmacology.",
+    "doc_target": "I have a medicine.",
+    "noun_a": "anticholinergic",
+    "noun_b": "pharmacology",
+    "hypernym": "medicine",
+    "depth_a": 1,
+    "depth_b": 1
+  },
+  {
+    "doc_a": "I have a Veadar.",
+    "doc_b": "I have a Iyar.",
+    "doc_target": "I have a Jewish calendar month.",
+    "noun_a": "Veadar",
+    "noun_b": "Iyar",
+    "hypernym": "Jewish calendar month",
+    "depth_a": 1,
+    "depth_b": 1
+  }
+]
